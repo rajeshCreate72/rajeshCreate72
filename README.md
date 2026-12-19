@@ -1,6 +1,6 @@
 # Rajesh Gurugunti
 
-**Web Developer | React | Next.js | MERN Stack**
+**Full-Stack Developer | Go · React/Next.js · Solana/Rust**
 
 📍 Andhra Pradesh, India
 📧 [rajesh.gurugunti@gmail.com](mailto:rajesh.gurugunti@gmail.com)
@@ -8,21 +8,45 @@
 
 ## Skills
 
-**Languages:** JavaScript, Rust, HTML, CSS, SQL
+**Languages:** JavaScript, TypeScript, Go, Rust, SQL, HTML, CSS
 
-**Frontend:** React, Next.js, Redux, Context API, Tailwind CSS, Bootstrap
+**Blockchain:** Solana, Anchor, native Rust program development, PDAs, CPI, Borsh serialization
 
-**Backend:** Node.js, Express.js, MongoDB
+**Backend:** Go, Node.js, Express.js, PostgreSQL, MongoDB, JWT, REST APIs
 
-**Tools:** Git, GitHub, Linux, Figma
+**Frontend:** React, Next.js, Redux, Context API, Tailwind CSS
 
-**Other:** Data Structures & Algorithms, REST APIs
+**Tools:** Git, GitHub, Docker, Linux, Figma
 
 ## Projects
 
+### Freelance Escrow Backend
+
+[GitHub](https://github.com/rajeshCreate72/freelance-backend)
+
+Go/PostgreSQL REST API for a freelance marketplace covering the full job lifecycle — posting, applications, client-side freelancer assignment, and acceptance — with JWT auth (role-gated middleware) and ownership checks at every state transition. Verifies Solana escrow funding server-side by deriving the job's canonical PDA and cross-checking on-chain RPC state against stored wallet/budget data, rather than trusting client-reported payment status.
+
+**Tech:** Go, PostgreSQL, JWT, Docker, solana-go
+
+### Freelance Escrow Program
+
+[GitHub](https://github.com/rajeshCreate72/freelance-escrow)
+
+Native Solana/Anchor program handling escrow logic for the freelance platform above — funds held in a program-owned PDA, released only through enforced accept/deliver/review/deadline state transitions. Deployed to Solana devnet.
+
+**Tech:** Rust, Anchor, Solana
+
+### Auction Program
+
+[GitHub](https://github.com/rajeshCreate72/auction-program)
+
+Native Solana program in raw Rust (no Anchor) implementing auction creation, bidding, and closing logic — manual Borsh serialization, bump-seed-validated PDAs, CPI-based SOL transfers. Tested against a local validator; not yet deployed to devnet or mainnet.
+
+**Tech:** Rust, Solana, Borsh
+
 ### Collaborative Document Editor
 
-[Live Demo](https://document-editor-nextis.vercel.app/) · [GitHub](https://github.com/rajeshCreate72/document-editor-nextjs)
+[Live Demo](https://document-editor-nextjs.vercel.app/) · [GitHub](https://github.com/rajeshCreate72/document-editor-nextjs)
 
 Real-time collaborative document editor built with Next.js, Zustand, and Liveblocks, supporting multi-user editing and synchronized application state.
 
@@ -39,32 +63,18 @@ Full-stack theater booking application built with the MERN stack, featuring show
 ## Experience
 
 ### Web Developer Trainee — Authority Entrepreneurs
-
 **Mar 2026 – Jun 2026**
 
-* Maintained and improved 2 client service websites (10+ pages each): corrected text and UI issues and fixed 10+ bugs per
-site.
-* Resolved Force Dark Mode rendering issues across both sites using CSS workarounds.
-* Built a single reusable React component that handles all image-preview modals.
-* Standardized typography and styling across 10+ pages of one site.
-* Fixed responsive layout issues for mobile, md and lg screens using Tailwind CSS.
-* Built new features and maintained an admin dashboard for managing a client’s customers, services and service
-registrations.
+* Standardized design patterns, typography, and reusable styling systems across client-facing pages.
+* Built modular, reusable UI components, reducing codebase redundancy.
+* Diagnosed and resolved responsive design and cross-device layout issues.
 
 ### React Intern — Nura9
-
 **Mar 2025 – Mar 2026**
 
-* Developed a document generation platform using React, implementing dynamic multi-step forms, backend
-API integration, user-input handling, and frontend PDF generation with automatic downloads
-* Developed and enhanced administrative dashboard interfaces for user management, editable data tables, and
-workflow operations.
-* Built and maintained reusable React components for application features and standardized UI patterns across
-projects.
-* Integrated frontend workflows with backend APIs, handling asynchronous data flow, user interactions, and
-application states.
-* Improved and refined responsive homepage interfaces for live company websites, resolving UI issues and
-maintaining consistent layouts across screen sizes.
+* Built a React document generation platform: dynamic multi-step forms, backend API integration, client-side PDF generation.
+* Developed and maintained administrative dashboard interfaces across 16 modules, including editable data-table workflows.
+* Managed cross-module state with Redux and Redux Thunk; coordinated with design and backend teams via Git workflows.
 
 ## Education
 
