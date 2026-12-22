@@ -2,7 +2,7 @@
 
 **Full-Stack Developer | Go · React/Next.js · Solana/Rust**
 
-📍 Andhra Pradesh, India
+📍 Hyderabad, India
 📧 [rajesh.gurugunti@gmail.com](mailto:rajesh.gurugunti@gmail.com)
 🔗 [LinkedIn](https://www.linkedin.com/in/guruguntirajesh/) · [Portfolio](https://rajeshgurugunti.vercel.app/)
 
